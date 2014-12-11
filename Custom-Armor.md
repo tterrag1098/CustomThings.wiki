@@ -11,7 +11,7 @@ Without further ado, here are the fields for custom armor:
 Note: all arrays are size 4, and match up with the type of the armor (0 - boots, 1 - legs, 2 - chest, 3 - helm)
 
 |  Field Name  |      Type      |   Description   |  Default  |
-|==============|:==============:|=================|:=========:|
+|--------------|:--------------:|-----------------|:---------:|
 |    armors    | Integer Array  | The armor types to register. An array of 4 numbers from 0-3 representing the armor pieces to add to the game. | [0, 1, 2, 3] |
 | durabilities | Integer Array  | Durability of each armor type. Represents the exact number of times this armor can absorb damage before it breaks. | [100, 400, 500, 150] |
 | protectionDisplays | Integer Array | The amount of armor symbols (in halves of symbols) to display as the protection of each piece. | [1, 2, 3, 1] |
