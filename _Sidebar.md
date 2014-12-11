@@ -13,6 +13,6 @@
 
 * [Custom Blocks (WIP)](https://github.com/tterrag1098/CustomThings/wiki/Custom-Blocks)
 
-## Custom Recipes
+## [Custom Recipes](https://github.com/tterrag1098/CustomThings/wiki/Custom-Recipes)
 
 * [Shaped Recipes]
