@@ -1,4 +1,4 @@
-There are two types of recipes in minecraft, **shaped** and **shapeless**. CustomThings also allows you to add **smelting* recipes.
+There are two types of recipes in minecraft, **shaped** and **shapeless**. CustomThings also allows you to add **smelting** recipes.
 
 ___
 ### Shaped
