@@ -1,4 +1,4 @@
-When you first launch the game, your shapedRecipeAdditions.json file will look like this:
+When you first launch the game, your shapedRecipes.json file will look like this:
 
     {"data":
         [
