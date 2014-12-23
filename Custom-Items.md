@@ -1,3 +1,3 @@
-Custom simple items have no extra fields beyond a name.
+Custom simple items have only one extra field beyond a name. This is the "container" field, and defines an ItemStack (using [standard notation for ItemStack](https://github.com/tterrag1098/CustomThings/wiki/Defining-a-Custom-ItemStack)) that will be left in the crafting table / other inventories when this item is "used up." It can be defined as "this" to simply leave itself.
 
 This feature exists for crafting recipe items and other various miscellaneous items you might need. They have no special function other than to exist in the game.
