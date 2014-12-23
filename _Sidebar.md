@@ -11,7 +11,7 @@
 
 ## Custom Blocks
 
-* [Custom Blocks (WIP)](https://github.com/tterrag1098/CustomThings/wiki/Custom-Blocks)
+* [Custom Blocks](https://github.com/tterrag1098/CustomThings/wiki/Custom-Blocks)
 
 ## [Custom Recipes](https://github.com/tterrag1098/CustomThings/wiki/Custom-Recipes)
 
