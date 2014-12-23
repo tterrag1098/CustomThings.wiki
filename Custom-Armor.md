@@ -19,3 +19,4 @@ Note: all arrays are size 4, and match up with the type of the armor (0 - boots,
 | protectionMaxes    | Integer Array | The max amount of damage each piece can absorb. See above definition for protection maxes. | [5, 15, 20, 7] |
 | priorities   | Integer Array  | The priority of each piece. See above definition for priorities. | [0, 0, 0, 0]
 |enchantability|    Integer     | The enchantability of the armor set. | 15 |
+|   material   |    String      | The repair material of this tool. A custom itemstack. | "null" |
