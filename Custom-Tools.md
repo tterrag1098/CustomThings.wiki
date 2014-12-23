@@ -10,4 +10,4 @@ Here are the fields for custom tools:
 |  efficiency  |     Float      | The speed of this tool on its proper material. | 4.0f |
 |    damage    |     Float      | The base attack damage of this tool. Pickaxe is 2 + this value, Shovel is 1 + this value, Axe is 3 + this value, and Sword is 4 + this value. | 1.0f |
 |enchantability|    Integer     | The enchantability of this tool type. | 5 |
-|   material   |    String      | The material name of this item. Each tool must have a unique material name. | "null" |
+|   material   |    String      | The repair material of this tool. A custom itemstack. | "null" |
