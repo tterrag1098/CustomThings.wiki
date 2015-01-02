@@ -18,7 +18,7 @@ To add a shaped recipe, you must define a grid of items to use. For help definin
 
 Here is an example of a recipe that takes a 3x3 of iron ore to make a gold ore:
 
-    {"recipes":
+    {"data":
         [
             "input": [["oreIron", "oreIron", "oreIron"], 
                       ["oreIron", "oreIron", "oreIron"], 
