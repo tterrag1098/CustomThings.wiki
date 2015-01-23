@@ -48,4 +48,6 @@ Finally, you do not need to define blank spaces in your recipe, they will be fil
         ]
     }
 
+If a recipe *requires* blank spaces, this can be done using the "null" key word. Doing this is useful for shapes such as the "pickaxe" shape where it is not acceptable for all items to be pushed to the left side of the grid.
+
 Once again, the formatting is optional but helps to visualize the recipe. As you can see, the second two string arrays only hold one string, yet this recipe is valid.
