@@ -19,6 +19,10 @@
 * [Shapeless Recipes](https://github.com/tterrag1098/CustomThings/wiki/Custom-Shapeless-Recipes)
 * [Smelting Recipes](https://github.com/tterrag1098/CustomThings/wiki/Custom-Smelting-Recipes)
 
+## Other Custom Things
+
+* [Custom Achievements](https://github.com/tterrag1098/CustomThings/wiki/Custom-Achievements)
+
 ## Miscellaneous
 
 * [Defining a Recipe Item](https://github.com/tterrag1098/CustomThings/wiki/Defining-a-Recipe-Item)
