@@ -8,6 +8,6 @@ Lang files are a bit more complex. If you added some items without giving them l
 
 To add english translations for your food, create a file called en_US.lang in your /lang directory. Then inside, define the lang entries like so:
 
-    item.customthings.itemname.name=My Item
+    item.itemname.name=My Item
 
 And so on and so forth. For other languages, see [here](http://minecraft.gamepedia.com/Language) for the names of the files.
