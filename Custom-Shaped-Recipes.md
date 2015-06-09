@@ -48,7 +48,7 @@ Finally, you do not need to define blank spaces in your recipe, they will be fil
                           ["stickWood"                 ],
                           ["stickWood"                 ]],
                 "output": ""
-            {
+            }
         ]
     }
 
