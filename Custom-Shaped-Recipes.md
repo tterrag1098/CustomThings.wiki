@@ -20,10 +20,12 @@ Here is an example of a recipe that takes a 3x3 of iron ore to make a gold ore:
 
     {"data":
         [
-            "input": [["oreIron", "oreIron", "oreIron"], 
-                      ["oreIron", "oreIron", "oreIron"], 
-                      ["oreIron", "oreIron", "oreIron"]],
-            "output": "oreGold"
+            {
+                "input": [["oreIron", "oreIron", "oreIron"], 
+                          ["oreIron", "oreIron", "oreIron"], 
+                          ["oreIron", "oreIron", "oreIron"]],
+                "output": "oreGold"
+            }
         ]
     }
 
