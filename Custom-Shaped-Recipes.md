@@ -31,9 +31,11 @@ The line breaks aren't necessary, but they help to visualize the grid of the rec
 
     {"data":
         [
-            "input": [["oreIron", "oreIron"], 
-                      ["oreIron", "oreIron"]],
-            "output": "oreGold"
+            {
+                "input": [["oreIron", "oreIron"], 
+                          ["oreIron", "oreIron"]],
+                "output": "oreGold"
+            }
         ]
     }
 
@@ -41,10 +43,12 @@ Finally, you do not need to define blank spaces in your recipe, they will be fil
 
     {"data":
         [
-            "input": [["ingotCopper", "ingotCopper"], 
-                      ["stickWood"                 ],
-                      ["stickWood"                 ]],
-            "output": ""
+            {
+                "input": [["ingotCopper", "ingotCopper"], 
+                          ["stickWood"                 ],
+                          ["stickWood"                 ]],
+                "output": ""
+            {
         ]
     }
 
