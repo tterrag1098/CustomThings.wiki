@@ -25,6 +25,7 @@
 
 ## Miscellaneous
 
+* [Adding Tooltips](https://github.com/tterrag1098/CustomThings/wiki/Tooltips)
 * [Defining a Recipe Item](https://github.com/tterrag1098/CustomThings/wiki/Defining-a-Recipe-Item)
 * [Defining a Custom ItemStack](https://github.com/tterrag1098/CustomThings/wiki/Defining-a-Custom-ItemStack)
 * [Adding Icons and Lang Files](https://github.com/tterrag1098/CustomThings/wiki/Adding-Icons-and-Lang-Files)
