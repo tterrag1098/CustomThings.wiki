@@ -1,3 +1,11 @@
+When you first launch the game, your customItems.json file will look like this:
+
+    {"data":
+        [
+                
+        ]
+    }
+
 Custom Items can be used to create simple items for crafting recipes and other simple purposes. They only have a few fields, but even so they are quite versatile.
 
 Here are the fields for custom items:
@@ -8,3 +16,17 @@ Here are the fields for custom items:
 | oreDictNames | String Array   | A list of ore dictionary names to give to the item. This is in addition to the default name, which is item[name]. | `null` (no extra names)
 | maxStackSize |    Integer     | The max stack size this item can have. | 64
 |   burnTime   |    Integer     | The amount of ticks this item will fuel a furnace for. | 0 (not a fuel) |
+
+Example:
+	
+	{"data":
+        [
+                {
+					"name": "customfuel",			
+					"container": "null",
+					"oreDictNames": "coal",
+					"maxStackSize": "64",
+					"burnTime": "320"
+				}
+        ]
+    }
