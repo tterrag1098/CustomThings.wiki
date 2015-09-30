@@ -10,6 +10,8 @@ Without further ado, here are the fields for custom armor:
 
 All arrays are size 4, with the exception of "armors" which can be size 1-4. They match up with the type of the armor (3 - boots, 2 - legs, 1 - chest, 0 - helm). The unused slots can be filled with a value of 0.
 
+The item icons will have to be named in the following convention, where "name" is replaced with the actual item name as named in the "name" field: nameboots.png, namelegs.png, namechest.png, namehelm.png. Skin textures are name1.png and name2.png.
+
 
 |  Field Name  |      Type      |   Description   |  Default  |
 |--------------|:--------------:|-----------------|:---------:|
