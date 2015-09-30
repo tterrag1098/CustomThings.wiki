@@ -8,7 +8,8 @@ There are three main numbers that affect the formula of how much damage to block
 
 Without further ado, here are the fields for custom armor:
 
-Note: all arrays are size 4, and match up with the type of the armor (0 - boots, 1 - legs, 2 - chest, 3 - helm)
+All arrays are size 4, with the exception of "armors" which can be size 1-4. They match up with the type of the armor (3 - boots, 2 - legs, 1 - chest, 0 - helm). The unused slots can be filled with a value of 0.
+
 
 |  Field Name  |      Type      |   Description   |  Default  |
 |--------------|:--------------:|-----------------|:---------:|
