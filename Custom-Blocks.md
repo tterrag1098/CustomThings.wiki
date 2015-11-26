@@ -13,7 +13,7 @@ Here are the fields for custom blocks:
 |   isOpaque   |    Boolean    | If this block is opaque of not. If a block is opaque it will prevent blocks from rendering behind it, and do other things like kill grass. If this is false, the block can be "see-through" without causing rendering issues. | true
 |  lightLevel  |    Integer    | The light level of the block. This is a number from 0 to 15. For example, a torch is 14, and glowstone is 15. | 0
 | maxStackSize |    Integer    | Works the same as the item field, defines the max stack size this block can have as an item. | 64
-| oreDictNames | String Array   | A list of ore dictionary names to give to the item. This is in addition to the default name, which is item[name]. | `null` (no extra names)
+| oreDictNames | String Array   | A list of ore dictionary names to give to the block. This is in addition to the default name, which is block[name]. | `null` (no extra names)
 |    drops     | String Array  | The drops from this block. Use the [standard notation](https://github.com/tterrag1098/CustomThings/wiki/Defining-a-Custom-ItemStack) for defining an ItemStack, with one extra thing. You are able to specify the stack size as a ***range***, i.e. `"minecraft:redstone;0#4-10"`. This line will drop anywhere from 4 to 10 redstone dust from each block mined.| \[] (drops itself) |
 |    minXp     |    Integer    | Minimum XP that can drop from this block when broken. Not recommended to be changed if the block drops itself. | 0 |
 |    maxXp     |    Integer    | Maximum XP that can drop from this block when broken. Not recommended to be changed if the block drops itself. | 0 |
