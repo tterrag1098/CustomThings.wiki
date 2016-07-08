@@ -26,6 +26,7 @@ The item icons will have to be named in the following convention, where "name" i
 
 ### Example
 	
+```json
 {"data": [
     {   
         "name": "nanosuit",
@@ -36,6 +37,7 @@ The item icons will have to be named in the following convention, where "name" i
         "enchantability": 0,
     }
 ]}
+```
 
 ### Textures
 	
