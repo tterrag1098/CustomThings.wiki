@@ -43,7 +43,10 @@ Example:
 
 Textures:
 	
-	#The png files must be named like these ones to work, in my exemple I used the armor's name as "nanosuit". In your case you will use your armor's customname. Put the images into the "icons" folder.
+	#The png files must be named like these ones to work.
+	In my exemple I used the armor's name as "nanosuit".
+
+	In your case you will use your armor's customname. Remmeber to put the images into the "icons" folder.
 
 
 	nanosuitHelm.png                # icon for the Helmet
