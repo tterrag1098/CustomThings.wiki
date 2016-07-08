@@ -44,9 +44,10 @@ Example:
 Textures:
 	
 	#The png files must be named like these ones to work.
-	In my exemple I used the armor's name as "nanosuit".
+	#In my exemple I used the armor's name as "nanosuit".
 
-	In your case you will use your armor's customname. Remmeber to put the images into the "icons" folder.
+	#In your case you will use your armor's customname. 
+	#Remmeber to put the images into the "icons" folder.
 
 
 	nanosuitHelm.png                # icon for the Helmet
@@ -63,7 +64,8 @@ Textures:
 
 Localization:  [Adding Icons and Lang Files](https://github.com/tterrag1098/CustomThings/wiki/Adding-Icons-and-Lang-Files)
 	
-	#To give name to each peace see the "Adding Icons and Lang Files" page, except its a bit different. Follow the exemple:
+	#To give name to each peace see the "Adding Icons and Lang Files" page. 
+	#Except its a bit different. Follow the exemple:
 
 	item.nanosuitHelm.name=Nanosuit Helmet for Smart People
 	item.nanosuitChest.name=Nanosuit Chest for Powerful Mans
