@@ -24,50 +24,19 @@ The item icons will have to be named in the following convention, where "name" i
 
 
 
-Example:
+### Example
 	
-	{"data":
-	[
-        {   "name": "nanosuit",
-            "armors": [0,1,2,3],
-            "durabilities": [100,200,300,400],
-            "protectionDisplays": [2,2,2,2],
-            "protectionRatios": [1,1,1,1],
-            "protectionMaxes": [20,20,20,20],
-            "priorities": [0,0,0,0],
-            "enchantability": 0,
-            "material": "null"
-		}
-	]
+{"data": [
+    {   
+        "name": "nanosuit",
+        "durabilities": [100,200,300,400],
+        "protectionDisplays": [2,2,2,2],
+        "protectionRatios": [1,1,1,1],
+        "protectionMaxes": [20,20,20,20],
+        "enchantability": 0,
     }
+]}
 
-Textures:
+### Textures
 	
-	#The png files must be named like these ones to work.
-	#In my exemple I used the armor's name as "nanosuit".
-
-	#In your case you will use your armor's customname. 
-	#Remmeber to put the images into the "icons" folder.
-
-
-	nanosuitHelm.png                # icon for the Helmet
-	nanosuitChest.png               # icon for the Chest
-	nanosuitLegs.png                # icon for the Legs
-	nanosuitBoots.png               # icon for the Boots
-
-
-	#And these two are the skin texture, in minecraft they are stored in two .png files.
-
-
-	nanosuit1.png                # The upper part of the skin (Have Chest, Arms and Head)
-	nanosuit2.png                # The bottom part of the skin (Have Legs and Boots)
-
-Localization:  [Adding Icons and Lang Files](https://github.com/tterrag1098/CustomThings/wiki/Adding-Icons-and-Lang-Files)
-	
-	#To give name to each peace see the "Adding Icons and Lang Files" page. 
-	#Except its a bit different. Follow the exemple:
-
-	item.nanosuitHelm.name=Nanosuit Helmet for Smart People
-	item.nanosuitChest.name=Nanosuit Chest for Powerful Mans
-	item.nanosuitLegs.name=Nanosuit Legs for someone like you
-	item.nanosuitBoots.name=Nanosuit Bolada dos HUE BR
+For the model textures, use the vanilla armors as an example. name1.png is the upper part of the skin (Chest, Arms and Head), name2.png is the bottom part of the skin (Legs and Boots).
