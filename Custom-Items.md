@@ -27,7 +27,6 @@ Example:
         [
                 {
 					"name": "customfuel",			
-					"container": "null",
 					"oreDictNames": ["coal"],
 					"maxStackSize": "64",
 					"burnTime": "320"
