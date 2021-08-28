@@ -18,3 +18,22 @@ Here are the fields for custom blocks:
 |    minXp     |    Integer    | Minimum XP that can drop from this block when broken. Not recommended to be changed if the block drops itself. | 0 |
 |    maxXp     |    Integer    | Maximum XP that can drop from this block when broken. Not recommended to be changed if the block drops itself. | 0 |
 |  textureMap  | String Array  | Map of sides to texture. Each string is the exact texture name for the given side. For example if you use the String "derp" for side 4, the texture for the side 4 will be derp.png. This is in order of the Minecraft sides, so 0=down, 1=up, 2=north, 3=south, 4=west, 5=east. | null (will use the standard [name].png texture)
+
+Example:
+	
+	{"data":
+        [
+            {
+		"name": "test",
+		"type": "rock",
+		"shape": "normal",
+		"hardness": 1.0,
+		"resistance": 8.0,
+		"harvestLevel": 2,
+            "toolType": "pickaxe",
+		"isOpaque": true,
+		"lightLevel": 1,
+		"maxStackSize": 64
+		}
+        ]
+        }
